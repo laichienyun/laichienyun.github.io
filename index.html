@@ -336,7 +336,7 @@ figure{margin:0}figcaption{font-size:13px;color:var(--soft);margin-top:6px}
 <script>
 {
   // Links to other pages always open in a new tab, including ones added later in edit mode.
-  document.addEventListener('click', e => { const a = e.target.closest('a[href]'); if (!a || false) return; const h = a.getAttribute('href'); if (/^https?:/.test(h)) { a.target = '_blank'; a.rel = 'noopener'; } else if (/^(results\.html|poster\.jpg|review-\d+\.html)/.test(h)) { a.target = '_blank'; a.rel = 'noopener'; } } }, true);
+  document.addEventListener('click', e => { const a = e.target.closest('a[href]'); if (!a || false) return; const h = a.getAttribute('href'); if (/^https?:/.test(h)) { a.target = '_blank'; a.rel = 'noopener'; } else if (/^(results\.html|poster\.jpg|review-\d+\.html)/.test(h)) { a.target = '_blank'; a.rel = 'noopener'; } }, true);
   // Placeholder links ("link to add") do nothing when clicked.
   document.querySelectorAll('a.ph[href="#"]').forEach(a => a.addEventListener('click', e => e.preventDefault()));
   document.querySelectorAll('.zoom').forEach(z => z.addEventListener('click', () => {
